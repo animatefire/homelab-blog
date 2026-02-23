@@ -1,0 +1,20 @@
+disabled = false
+languageCode = "en"
+languageName = "English"
+weight = 1
+title = "John Pfannkuchen"
+
+[params]
+displayName = "EN"
+isoCode = "en"
+rtl = false
+dateFormat = "2 January 2006"
+
+  [params.author]
+  links = [ ]
+
+["params.author"]
+name = "John Pfannkuchen"
+email = "johnpfannkuchen@gmail.com"
+headline = "A place to ruminate on my learnings on all things cloud infrastructure."
+bio = "English teacher turned IT Nerd"
